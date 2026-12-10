@@ -5,7 +5,7 @@ UCF degree journey blocks for the block editor: a Degree Finder and a Degree Lis
 This repo is the WordPress plugin the blocks ship in. The blocks themselves are built in
 [UCF/ucf-react-component-library](https://github.com/UCF/ucf-react-component-library), where they
 are the `ucf-degrees` plugin (`plugins/ucf-degrees/`). For what the plugin does and how to install
-it, see [README.txt](README.txt).
+it, see [readme.txt](readme.txt).
 
 | Block | Name |
 | ----- | ---- |
@@ -18,7 +18,9 @@ it, see [README.txt](README.txt).
 | ---- | ---------- |
 | `ucf-degree-blocks-plugin.php` | The plugin's main file: its header, and the line that loads `blocks/ucf-degrees.php`. |
 | `blocks/` | The built blocks. Generated; written by the library's release. |
-| `README.txt` | The WordPress readme: description, installation, changelog. |
+| `readme.txt` | The WordPress readme: description, installation, changelog. |
+| `composer.json` | The Composer package `ucf/ucf-degree-blocks-plugin`, served by UCF's Packagist ([UCF/ucf-packagist](https://github.com/UCF/ucf-packagist)). |
+| `.github/workflows/trigger-packagist-update.yml` | On a published release, asks UCF's Packagist to rebuild this package. |
 
 **`blocks/` is generated.** The library's release workflow replaces the folder and opens a pull
 request here. Any edit made to it in this repo is overwritten by the next release: fix the
@@ -44,8 +46,9 @@ requests.
 
 1. Merge the library's release pull request (its `docs/releasing.md`, "Merging a release pull
    request").
-2. Bump `Version:` in `ucf-degree-blocks-plugin.php` and `Stable tag:` in `README.txt`, and add a changelog entry.
-3. Publish a GitHub release tagged with that version.
+2. Bump `Version:` in `ucf-degree-blocks-plugin.php` and `Stable tag:` in `readme.txt`, and add a changelog entry.
+3. Publish a GitHub release tagged with that version. Publishing it rebuilds this package on
+   UCF's Packagist, and sites update through Composer.
 
 ## License
 

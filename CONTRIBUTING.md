@@ -98,7 +98,7 @@ Adhering to the following process is the best way to submit a pull request:
 
     **Don't edit `blocks/`.** It is built in [UCF/ucf-react-component-library](https://github.com/UCF/ucf-react-component-library) and replaced by each of its releases. Changes to a block belong in that repo.
 
-    README changes go in `README.txt` (what WordPress shows) or `README.md` (how this repo works), whichever the change is about.
+    README changes go in `readme.txt` (what WordPress shows) or `README.md` (how this repo works), whichever the change is about.
 
 6. Locally merge the upstream `rc-*` or `main` branch (whichever you branched off of initially) into your topic branch:
 
