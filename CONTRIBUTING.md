@@ -1,4 +1,4 @@
-# Contributing to {{My Project}}
+# Contributing to UCF Degree Blocks
 
 Thank you for your interest in contributing to this project!  If you are a developer for UCF and want to contribute to this plugin, we'd love to hear from you.
 
@@ -16,7 +16,7 @@ This document outlines the best ways to submit new ideas or inform us of bugs.  
 
 ## Using the issue tracker
 
-The [issue tracker](https://github.com/UCF/{{My-Project}}/issues) in Github is the preferred channel for [bug reports](#bug-reports), [feature requests](#feature-requests) and [submitting pull requests](#pull-requests).
+The [issue tracker](https://github.com/UCF/ucf-degree-blocks-plugin/issues) in Github is the preferred channel for [bug reports](#bug-reports), [feature requests](#feature-requests) and [submitting pull requests](#pull-requests).
 
 Please do not use the issue tracker for personal support requests.  The [#help-plugins Teams channel](https://teams.microsoft.com/l/channel/19%3a5325780226474b76b53d50029eae9e22%40thread.skype/help-plugins?groupId=5e3e72e2-3599-47b3-bcfc-bb3d5b579f12&tenantId=bb932f15-ef38-42ba-91fc-f3c59d5dd1f1) is the best place to get help with your project.  See the section on [getting help](#asking-questionsgetting-help) for more information.
 
@@ -30,10 +30,10 @@ Before you submit a new bug report, please follow these steps:
 
 1. **Use the GitHub issue search** &mdash; check if the issue has already been reported.  Feel free to comment in the existing issue if it is still open and you have new information to share.
 
-2. **Check if the issue has been fixed** &mdash; if you're not running the latest version of the plugin, please check your code against the repo's `master` branch first (`master` will always contain the latest, stable project code). If you are running the latest version, make sure the problem isn't already resolved in an upcoming [milestone](https://github.com/UCF/{{My-Project}}/milestones).
+2. **Check if the issue has been fixed** &mdash; if you're not running the latest version of the plugin, please check your code against the repo's `main` branch first (`main` will always contain the latest, stable project code). If you are running the latest version, make sure the problem isn't already resolved in an upcoming [milestone](https://github.com/UCF/ucf-degree-blocks-plugin/milestones).
 
 ### Submit a bug report
-If you've followed the steps above and have a valid bug report to submit, you can submit it by [creating a new issue in Github](https://github.com/UCF/{{My-Project}}/issues/new?template=bug_report.md).
+If you've followed the steps above and have a valid bug report to submit, you can submit it by [creating a new issue in Github](https://github.com/UCF/ucf-degree-blocks-plugin/issues/new?template=bug_report.md).
 
 Add a descriptive, understandable title and details about the bug in the description field, following the template provided. Please try to be as detailed as possible in your report. What steps will reproduce the issue? What browser(s) and OS experience the problem? Do other browsers show the bug differently? What would you expect to be the outcome? All of the information you provide will help us quickly evaluate and fix the issue.
 
@@ -42,11 +42,11 @@ If you have a live example of the bug available somewhere public, please include
 
 ## Feature requests
 
-We welcome new feature requests from developers across campus.  Before submitting a new request, think carefully about if the proposed feature aligns with the [goals of the project](https://github.com/UCF/{{My-Project}}/wiki/#project-goals) and with [UCF's brand](https://www.ucf.edu/brand/). We strongly encourage the discussion of new feature ideas in the [UCFTeam-CAMPUS-Wordpress Team](https://teams.microsoft.com/l/team/19%3acf4fa1fd7b1042949ecd1acf5413aa22%40thread.skype/conversations?groupId=5e3e72e2-3599-47b3-bcfc-bb3d5b579f12&tenantId=bb932f15-ef38-42ba-91fc-f3c59d5dd1f1).
+We welcome new feature requests from developers across campus.  Before submitting a new request, think carefully about if the proposed feature aligns with the [goals of the project](https://github.com/UCF/ucf-degree-blocks-plugin/wiki/#project-goals) and with [UCF's brand](https://www.ucf.edu/brand/). We strongly encourage the discussion of new feature ideas in the [UCFTeam-CAMPUS-Wordpress Team](https://teams.microsoft.com/l/team/19%3acf4fa1fd7b1042949ecd1acf5413aa22%40thread.skype/conversations?groupId=5e3e72e2-3599-47b3-bcfc-bb3d5b579f12&tenantId=bb932f15-ef38-42ba-91fc-f3c59d5dd1f1).
 
 Please provide as much detail and context as possible to justify the inclusion of your idea in the plugin. We reserve the right to deny feature requests when they don't align with the project's goals, or if said feature is already accomplishable with existing utilities/components.
 
-You can submit a new feature request by [creating a new issue in Github](https://github.com/UCF/{{My-Project}}/issues/new?template=feature_request.md) and filling out the provided template.
+You can submit a new feature request by [creating a new issue in Github](https://github.com/UCF/ucf-degree-blocks-plugin/issues/new?template=feature_request.md) and filling out the provided template.
 
 
 ## Pull requests
@@ -68,20 +68,20 @@ Adhering to the following process is the best way to submit a pull request:
 
    ```bash
    # Clone your fork of the repo into the current directory
-   git clone https://github.com/<your-username>/{{My-Project}}.git
+   git clone https://github.com/<your-username>/ucf-degree-blocks-plugin.git
 
    # Navigate to the newly cloned directory
-   cd {{My-Project}}
+   cd ucf-degree-blocks-plugin
 
    # Assign the original repo to a remote called "upstream"
-   git remote add upstream https://github.com/UCF/{{My-Project}}.git
+   git remote add upstream https://github.com/UCF/ucf-degree-blocks-plugin.git
    ```
 
 3. If you cloned a while ago, get the latest changes from upstream:
 
    ```bash
-   git checkout master
-   git pull upstream master
+   git checkout main
+   git pull upstream main
    ```
 
 4. Create a new topic branch to contain your feature, change, or fix.
@@ -90,20 +90,20 @@ Adhering to the following process is the best way to submit a pull request:
    git checkout -b <topic-branch-name>
    ```
 
-    New branches **must** be branched off of the most recent existing `rc-*` branch (typically there will only be one open at a time), or off of `master` directly if no `rc-*` branch exists.
+    New branches **must** be branched off of the most recent existing `rc-*` branch (typically there will only be one open at a time), or off of `main` directly if no `rc-*` branch exists.
 
     **Never create _any_ new branch from the `develop` branch**--`develop` exists solely for project maintainers' usage and is considered a "dirty" branch. **Branches created from `develop` will not be merged into the project.**
 
 5. Commit your changes in logical chunks. Please provide [helpful, readable commit messages](https://chris.beams.io/posts/git-commit/) (avoid nondescriptive messages such as "bugfix" or "minor change").
 
-    If you're making changes to scss or js files, make sure you're minifying **and committing** those minified file changes.  scss and js file processing should be performed using gulp commands provided in the repo (see [gulpfile.js](https://github.com/UCF/{{My-Project}}/blob/master/gulpfile.js))
+    **Don't edit `blocks/`.** It is built in [UCF/ucf-react-component-library](https://github.com/UCF/ucf-react-component-library) and replaced by each of its releases. Changes to a block belong in that repo.
 
-    Additionally, make sure that any changes to the README are made in `README.txt`, NOT `README.md`.  The `README.md` file is generated automatically via the `gulp readme` task.  If you have any README updates to include with your changes, please make sure to run `gulp readme` so that both files get updated.
+    README changes go in `README.txt` (what WordPress shows) or `README.md` (how this repo works), whichever the change is about.
 
-6. Locally merge the upstream `rc-*` or `master` branch (whichever you branched off of initially) into your topic branch:
+6. Locally merge the upstream `rc-*` or `main` branch (whichever you branched off of initially) into your topic branch:
 
    ```bash
-   git merge --no-ff upstream master
+   git merge --no-ff upstream main
    ```
 
 7. Push your topic branch up to your fork:
@@ -112,7 +112,7 @@ Adhering to the following process is the best way to submit a pull request:
    git push origin <topic-branch-name>
    ```
 
-8. [Open a Pull Request](https://help.github.com/articles/about-pull-requests/) against the `rc-*` or `master` branch (whichever you initially branched off of.) Pull request titles and descriptions should be as descriptive and clear as possible.
+8. [Open a Pull Request](https://help.github.com/articles/about-pull-requests/) against the `rc-*` or `main` branch (whichever you initially branched off of.) Pull request titles and descriptions should be as descriptive and clear as possible.
 
 -----
 
@@ -122,7 +122,7 @@ In general, we keep conversations about distributed UCF WordPress projects in th
 
 Whenever you post a question in this Team, please include your **job title**, information about the **college or department** you work for, as well as the **site(s) you need help with** to help us help you more effectively.
 
-If you need help with using this theme on your site, please check out our [project documentation](https://github.com/UCF/{{My-Project}}/wiki) first.  If you can't find the answer to your question there, drop us a line in the [#help-plugins channel](https://teams.microsoft.com/l/channel/19%3a5325780226474b76b53d50029eae9e22%40thread.skype/help-plugins?groupId=5e3e72e2-3599-47b3-bcfc-bb3d5b579f12&tenantId=bb932f15-ef38-42ba-91fc-f3c59d5dd1f1).  You don't need to @mention anyone specific, but **please note that you're using the {{My Project}} when posting your question** and include a link to your site if it's relevant to your question.
+If you need help with using this theme on your site, please check out our [project documentation](https://github.com/UCF/ucf-degree-blocks-plugin/wiki) first.  If you can't find the answer to your question there, drop us a line in the [#help-plugins channel](https://teams.microsoft.com/l/channel/19%3a5325780226474b76b53d50029eae9e22%40thread.skype/help-plugins?groupId=5e3e72e2-3599-47b3-bcfc-bb3d5b579f12&tenantId=bb932f15-ef38-42ba-91fc-f3c59d5dd1f1).  You don't need to @mention anyone specific, but **please note that you're using the UCF Degree Blocks when posting your question** and include a link to your site if it's relevant to your question.
 
 -----
 
@@ -134,32 +134,6 @@ Whenever you add or modify code in this repo, please follow the code style guide
 
 [Adhere to the WordPress PHP Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/) for new or modified code.
 
-### HTML
+### Blocks
 
-[Adhere to the mdo Code Guide.](http://codeguide.co/#html)
-
-- Use tags and elements appropriate for an HTML5 doctype (e.g., self-closing tags).
-- Use CDNs and HTTPS when referencing third-party JS.
-- Use [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) attributes when appropriate to promote accessibility.
-
-### CSS/Sass
-
-Adhere to the [mdo Code Guide](http://codeguide.co/#css) for basic CSS formatting guidelines, except for what's noted below.
-
-Use [CSS-Tricks' Sass Style Guide](https://css-tricks.com/sass-style-guide/) for Sass-specific features (e.g. order of extends, mixin inclusions, etc in a ruleset).
-
-- Declaration order: declarations should be in alphabetical order.
-- Selectors: all selectors in a ruleset should be on their own line.
-- All generated color pallettes and font sizes/weights should comply with [WCAG 2.0 AA contrast guidelines](https://www.w3.org/TR/WCAG20/#visual-audio-contrast) in their default state.  Components and utilities with hover/focus/active states should try to comply with these contrast requirements whenever possible.
-- Except in rare cases, don't remove default `:focus` styles (via e.g. `outline: none;`) without providing alternative styles. See [this A11Y Project post](http://a11yproject.com/posts/never-remove-css-outlines/) for more details.
-
-New/modified Sass code should not throw any Sass-lint errors.  We recommend using a [Sass-lint integration with your IDE of choice](https://www.npmjs.com/package/sass-lint#ide-integration) to show linter warnings/errors as you code.  This repo includes a Sass-lint config file with the desired linter rulesets for this project.
-
-### JS
-
-[Adhere to the jQuery Coding Standards and Best Practices](http://lab.abhinayrathore.com/jquery-standards/).
-
-- 2 spaces (no tabs)
-- Don't use [jQuery event alias convenience methods](https://github.com/jquery/jquery/blob/master/src/event/alias.js) (such as `$().focus()`). Instead, use [`$().trigger(eventType, ...)`](https://api.jquery.com/trigger/) or [`$().on(eventType, ...)`](https://api.jquery.com/on/), depending on whether you're firing an event or listening for an event. (For example, `$().trigger('focus')` or `$().on('focus', function (event) { /* handle focus event */ })`) We do this to be compatible with custom builds of jQuery where the event aliases module has been excluded.
-
-New/modified JavaScript code should not throw any eslint errors.  We recommend using a [eslint integration with your IDE of choice](https://eslint.org/docs/user-guide/integrations#editors) to show linter warnings/errors as you code.  This repo includes an eslint config file with the desired linter rulesets for this project.
+The blocks' PHP, JavaScript and CSS live in [UCF/ucf-react-component-library](https://github.com/UCF/ucf-react-component-library) and follow that repo's standards (its `CLAUDE.md` and `docs/architecture.md`).
