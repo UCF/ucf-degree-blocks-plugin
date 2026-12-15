@@ -2,7 +2,7 @@
 Contributors: ucfwebcom
 Requires at least: 6.6
 Tested up to: 6.8
-Stable tag: 0.0.0
+Stable tag: 1.0.0-alpha.1
 Requires PHP: 8.1
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -44,6 +44,10 @@ Requires WordPress 6.6 and PHP 8.1.
 
 
 == Changelog ==
+
+= 1.0.0-alpha.1 =
+* Added the `ucf-degrees` blocks (Degree List, Degree Finder) from `@ucf/components` v1.0.0-alpha.2.
+* Updated package meta; removed the old Packagist workflow.
 
 = 0.0.0 =
 * Plugin set up as the release repo for the `ucf-degrees` blocks. No blocks released yet.
