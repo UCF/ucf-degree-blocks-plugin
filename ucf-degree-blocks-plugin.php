@@ -1,13 +1,16 @@
 <?php
 /**
  * Plugin Name: UCF Degree Blocks
+ * Plugin URI: https://github.com/UCF/ucf-degree-blocks-plugin
  * Description: Degree journey blocks for UCF sites, built from the UCF React component library (UCF/ucf-react-component-library).
  * Version: 0.0.0
  * Requires at least: 6.6
  * Requires PHP: 8.1
  * Author: UCF Web Communications
  * License: GPL-3.0-or-later
+ * License URI: https://www.gnu.org/licenses/gpl-3.0.html
  * GitHub Plugin URI: UCF/ucf-degree-blocks-plugin
+ * Update URI: https://packagist.org/packages/ucf/ucf-degree-blocks-plugin
  *
  * @package ucf-degree-blocks-plugin
  */
